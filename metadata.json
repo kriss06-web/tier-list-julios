@@ -1,0 +1,6 @@
+{
+  "name": "Tier List Minias Julios RPG",
+  "description": "Créateur de Tier List interactif avec toutes les miniatures des vidéos de la chaîne YouTube @Julios-rpg (gestion des rangs S, A, B, C, D, ajout/suppression de rangs, personnalisation et export).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
