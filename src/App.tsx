@@ -11,7 +11,7 @@ import { toPng } from 'html-to-image';
 import confetti from 'canvas-confetti';
 import { PlusCircle, Sparkles, AlertCircle, Info, ExternalLink } from 'lucide-react';
 
-const STORAGE_KEY = 'julios_rpg_tierlist_v2';
+const STORAGE_KEY = 'julios_rpg_tierlist_v3';
 
 export default function App() {
   const [title, setTitle] = useState<string>('Tier List des Miniatures - Julios RPG');
